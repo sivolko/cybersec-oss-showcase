@@ -1299,6 +1299,11 @@ vulnerability_scanners:
   description: Autonomous penetration testing platform for Claude Code. 65 MCP tools,
     dual-graph architecture, multi-instance coordination, web UI, recording proxy,
     and evidence capture.
+- name: open-suite
+  repo: scottsturrock/open-suite
+  description: 'A free, open-source alternative to Burp Suite: an intercepting proxy
+    and web app security testing suite with Repeater, Intruder, Collaborator and a
+    built-in OWASP ZAP scanner. Linux, AGPL-3.0.'
 security_automation:
 - name: semgrep
   repo: semgrep/semgrep
@@ -1472,6 +1477,10 @@ security_automation:
   description: 'Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing
     framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For
     authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)'
+- name: Storm-Breaker
+  repo: ultrasecurity/Storm-Breaker
+  description: Full-featured Social Engineering Framework with Page Cloning, MITM
+    Proxy, Credential Capture, Session Extraction, and Real-time Monitoring.
 threat_intelligence:
 - name: misp
   repo: MISP/MISP
@@ -2638,6 +2647,10 @@ penetration_testing:
     fact-intent graph. 3rd Tencent Intelligent Attack-Defense online champion (634
     teams · 8h unattended · 1B tokens beat 4.5B). The Nüwa Test: give AIs Create/Language/History,
     let a civilization grow.'
+- name: pentestcode
+  repo: s0ld13rr/pentestcode
+  description: PentestCode - Multi-agent AI penetration testing system with persistent
+    engagement state, strategic coordination, and parallel autonomous operations.
 cryptography:
 - name: libsodium
   repo: jedisct1/libsodium
