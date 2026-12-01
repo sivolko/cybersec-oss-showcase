@@ -2147,6 +2147,10 @@ devsecops:
   description: Open-source AI cybersecurity harness. Build & deploy continuous security
     agents that find, prove, fix and monitor vulnerabilities across code, binaries,
     dependencies, infrastructure and AI agents. Web UI, CLI, CI and MCP.
+- name: awesome-cyber-skills
+  repo: joe-shenouda/awesome-cyber-skills
+  description: Hands-on cybersecurity labs, vulnerable applications and cyber ranges
+    for practicing offensive and defensive security skills
 incident_response:
 - name: volatility
   repo: volatilityfoundation/volatility
