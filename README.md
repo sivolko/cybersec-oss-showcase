@@ -3,7 +3,7 @@
 > A curated collection of the best open source cybersecurity tools, automatically updated with real-time GitHub metrics.
 
 [![Auto Update](https://github.com/sivolko/cybersec-oss-showcase/actions/workflows/update-data.yml/badge.svg)](https://github.com/sivolko/cybersec-oss-showcase/actions/workflows/update-data.yml)
-[![Last Updated](https://img.shields.io/badge/last%20updated-2026--12--04-brightgreen.svg)](https://github.com/sivolko/cybersec-oss-showcase)
+[![Last Updated](https://img.shields.io/badge/last%20updated-2026--12--05-brightgreen.svg)](https://github.com/sivolko/cybersec-oss-showcase)
 [![GitHub Pages](https://img.shields.io/badge/hosted%20on-GitHub%20Pages-blue.svg)](https://sivolko.github.io/cybersec-oss-showcase)
 
 ## 📊 Dashboard Overview
@@ -11,26 +11,26 @@
 - **Total Tools Tracked**: 750
 - **Categories**: 14
 - **Auto-Updated**: Daily at midnight UTC
-- **Last Scan**: 2026-12-04
+- **Last Scan**: 2026-12-05
 - **Total Community**: 6.0M+ stars
 
 ## 🗂️ Categories
 
 | Category | Tools | Top Tool | Stars |
 |----------|-------|----------|-------|
-| [🔍 Vulnerability Scanners](#vulnerability-scanners) | 322 | Awesome-Hacking | 127.3k ⭐ |
-| [🤖 Security Automation](#security-automation) | 42 | gitleaks | 31.5k ⭐ |
+| [🔍 Vulnerability Scanners](#vulnerability-scanners) | 322 | Awesome-Hacking | 127.4k ⭐ |
+| [🤖 Security Automation](#security-automation) | 42 | gitleaks | 31.6k ⭐ |
 | [🕵️ Threat Intelligence](#threat-intelligence) | 51 | maigret | 41.6k ⭐ |
 | [📦 Container Security](#container-security) | 33 | trivy | 40.0k ⭐ |
 | [☁️ Cloud Security Tools](#cloud-security) | 26 | algo | 30.5k ⭐ |
-| [🔧 DevSecOps](#devsecops) | 47 | the-book-of-secret-knowledge | 263.5k ⭐ |
-| [🚨 Incident Response](#incident-response) | 25 | sherlock | 120.9k ⭐ |
+| [🔧 DevSecOps](#devsecops) | 47 | the-book-of-secret-knowledge | 263.7k ⭐ |
+| [🚨 Incident Response](#incident-response) | 25 | sherlock | 121.1k ⭐ |
 | [🎯 Penetration Testing](#penetration-testing) | 110 | PayloadsAllTheThings | 83.2k ⭐ |
 | [🔒 Cryptography](#cryptography) | 21 | caddy | 80.0k ⭐ |
 | [📚 Security Learning](#security-learning) | 24 | x64dbg | 50.5k ⭐ |
 | [Network Security](#network-security) | 24 | SafeLine | 23.5k ⭐ |
 | [Information Gathering](#information-gathering) | 5 | Argus | 4.4k ⭐ |
-| [Mobile Security](#mobile-security) | 16 | rea | 489.1k ⭐ |
+| [Mobile Security](#mobile-security) | 16 | rea | 489.8k ⭐ |
 | [Blockchain Security](#blockchain-security) | 4 | openzeppelin-contracts | 27.4k ⭐ |
 
 
@@ -49,10 +49,10 @@
 
 ### ⭐ Most Popular Projects
 
-1. **[rea](https://github.com/morluto/rea)** (489.1k ⭐) - TypeScript
-2. **[the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)** (263.5k ⭐) - None
-3. **[Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking)** (127.3k ⭐) - None
-4. **[sherlock](https://github.com/sherlock-project/sherlock)** (120.9k ⭐) - Python
+1. **[rea](https://github.com/morluto/rea)** (489.8k ⭐) - TypeScript
+2. **[the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)** (263.7k ⭐) - None
+3. **[Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking)** (127.4k ⭐) - None
+4. **[sherlock](https://github.com/sherlock-project/sherlock)** (121.1k ⭐) - Python
 5. **[cs-video-courses](https://github.com/Developer-Y/cs-video-courses)** (85.1k ⭐) - None
 
 ---
@@ -63,14 +63,14 @@
 
 | Tool | Description | Stars | Language | Last Commit | Health |
 |------|-------------|-------|----------|-------------|--------|
-| [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | A collection of various awesome lists for hackers, pentesters and security resea... | 127.3k ⭐ | None | 1 month ago | 🟡 |
-| [strix](https://github.com/usestrix/strix) | Open-source AI penetration testing tool to find and fix your app’s vulnerabiliti... | 79.0k ⭐ | Python | Today | 🟢 |
+| [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | A collection of various awesome lists for hackers, pentesters and security resea... | 127.4k ⭐ | None | 1 month ago | 🟡 |
+| [strix](https://github.com/usestrix/strix) | Open-source AI penetration testing tool to find and fix your app’s vulnerabiliti... | 79.2k ⭐ | Python | Today | 🟢 |
 | [shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. It analyzes your sourc... | 52.7k ⭐ | TypeScript | 2 days ago | 🟢 |
-| [sniffnet](https://github.com/GyulyVGC/sniffnet) | Comfortably monitor your network traffic 🕵️‍♂️ | 43.5k ⭐ | Rust | 6 days ago | 🟢 |
+| [sniffnet](https://github.com/GyulyVGC/sniffnet) | Comfortably monitor your network traffic 🕵️‍♂️ | 43.5k ⭐ | Rust | Today | 🟢 |
 | [quivr](https://github.com/The-Vibe-Company/quivr) | An open-source engine that turns continuous content streams into search and moni... | 39.7k ⭐ | Go | Today | 🟢 |
-| [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITR... | 37.1k ⭐ | Python | 3 months ago | 🟡 |
-| [pentagi](https://github.com/vxcontrol/pentagi) | Fully autonomous AI Agents system capable of performing complex penetration test... | 35.7k ⭐ | Go | 2 weeks ago | 🟡 |
-| [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red-team work - 85 skill... | 35.0k ⭐ | Python | Today | 🟢 |
+| [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITR... | 37.2k ⭐ | Python | 3 months ago | 🟡 |
+| [pentagi](https://github.com/vxcontrol/pentagi) | Fully autonomous AI Agents system capable of performing complex penetration test... | 35.7k ⭐ | Go | 3 weeks ago | 🟡 |
+| [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red-team work - 85 skill... | 35.4k ⭐ | Python | Today | 🟢 |
 | [nuclei](https://github.com/projectdiscovery/nuclei) | Nuclei is a fast, customizable vulnerability scanner powered by the global secur... | 33.6k ⭐ | Go | Today | 🟢 |
 | [How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) | An evolving how-to guide for securing a Linux server. | 32.1k ⭐ | None | 2 months ago | 🟡 |
 
@@ -80,15 +80,15 @@
 
 | Tool | Description | Stars | Language | Last Commit | Health |
 |------|-------------|-------|----------|-------------|--------|
-| [gitleaks](https://github.com/gitleaks/gitleaks) | Find secrets with Gitleaks 🔑 | 31.5k ⭐ | Go | 1 week ago | 🟢 |
-| [fail2ban](https://github.com/fail2ban/fail2ban) | Daemon to ban hosts that cause multiple authentication errors | 19.2k ⭐ | Python | Today | 🟢 |
-| [semgrep](https://github.com/semgrep/semgrep) | Lightweight static analysis for many languages. Find bug variants with patterns ... | 18.2k ⭐ | C | Today | 🟢 |
+| [gitleaks](https://github.com/gitleaks/gitleaks) | Find secrets with Gitleaks 🔑 | 31.6k ⭐ | Go | 1 week ago | 🟢 |
+| [fail2ban](https://github.com/fail2ban/fail2ban) | Daemon to ban hosts that cause multiple authentication errors | 19.2k ⭐ | Python | 1 day ago | 🟢 |
+| [semgrep](https://github.com/semgrep/semgrep) | Lightweight static analysis for many languages. Find bug variants with patterns ... | 18.2k ⭐ | C | 1 day ago | 🟢 |
 | [wazuh](https://github.com/wazuh/wazuh) | Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for e... | 18.1k ⭐ | C++ | Today | 🟢 |
 | [systeminformer](https://github.com/winsiderss/systeminformer) | A free, powerful, multi-purpose tool that helps you monitor system resources, de... | 16.7k ⭐ | C | Today | 🟢 |
-| [crowdsec](https://github.com/crowdsecurity/crowdsec) | Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubern... | 15.9k ⭐ | Go | 1 day ago | 🟢 |
-| [sigma](https://github.com/SigmaHQ/sigma) | Main Sigma Rule Repository | 11.6k ⭐ | Python | 1 day ago | 🟢 |
+| [crowdsec](https://github.com/crowdsecurity/crowdsec) | Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubern... | 15.9k ⭐ | Go | Today | 🟢 |
+| [sigma](https://github.com/SigmaHQ/sigma) | Main Sigma Rule Repository | 11.7k ⭐ | Python | 2 days ago | 🟢 |
 | [httpx](https://github.com/projectdiscovery/httpx) | httpx is a fast and multi-purpose HTTP toolkit that allows running multiple prob... | 10.7k ⭐ | Go | Today | 🟢 |
-| [falco](https://github.com/falcosecurity/falco) | Cloud Native Runtime Security | 9.7k ⭐ | C++ | Today | 🟢 |
+| [falco](https://github.com/falcosecurity/falco) | Cloud Native Runtime Security | 9.7k ⭐ | C++ | 1 day ago | 🟢 |
 | [zeek](https://github.com/zeek/zeek) | Zeek is a powerful network analysis framework that is much different from the ty... | 8.3k ⭐ | C++ | Today | 🟢 |
 
 ## 🕵️ Threat Intelligence
@@ -100,12 +100,12 @@
 | [maigret](https://github.com/soxoj/maigret) | 🕵️‍♂️ Collect a dossier on a person by username from 6K websites | 41.6k ⭐ | Python | Today | 🟢 |
 | [web-check](https://github.com/lissy93/web-check) | 🕵️‍♂️ All-in-one OSINT tool for analysing any website | 35.7k ⭐ | TypeScript | 2 days ago | 🟢 |
 | [web-check](https://github.com/lissy93/web-check) | 🕵️‍♂️ All-in-one OSINT tool for analysing any website | 35.7k ⭐ | TypeScript | 2 days ago | 🟢 |
-| [spiderfoot](https://github.com/smicallef/spiderfoot) | SpiderFoot automates OSINT for threat intelligence and mapping your attack surfa... | 25.2k ⭐ | Python | 7 months ago | 🟡 |
+| [spiderfoot](https://github.com/smicallef/spiderfoot) | SpiderFoot automates OSINT for threat intelligence and mapping your attack surfa... | 25.3k ⭐ | Python | 7 months ago | 🟡 |
 | [social-analyzer](https://github.com/qeeqbox/social-analyzer) | API, CLI, and Web App for analyzing and finding a person's profile in 1000 socia... | 24.7k ⭐ | JavaScript | 3 weeks ago | 🟢 |
 | [Red-Teaming-Toolkit](https://github.com/infosecn1nja/Red-Teaming-Toolkit) | This repository contains cutting-edge open-source security tools (OST) for a red... | 10.9k ⭐ | None | 7 months ago | 🟡 |
 | [opencti](https://github.com/OpenCTI-Platform/opencti) | Open Cyber Threat Intelligence Platform | 10.5k ⭐ | TypeScript | Today | 🟢 |
-| [blackbird](https://github.com/antoniaci/blackbird) | An OSINT tool to search for accounts by username and email in social networks. | 10.4k ⭐ | Python | 1 month ago | 🟢 |
-| [blackbird](https://github.com/antoniaci/blackbird) | An OSINT tool to search for accounts by username and email in social networks. | 10.4k ⭐ | Python | 1 month ago | 🟢 |
+| [blackbird](https://github.com/antoniaci/blackbird) | An OSINT tool to search for accounts by username and email in social networks. | 10.4k ⭐ | Python | 1 month ago | 🟡 |
+| [blackbird](https://github.com/antoniaci/blackbird) | An OSINT tool to search for accounts by username and email in social networks. | 10.4k ⭐ | Python | 1 month ago | 🟡 |
 | [cai](https://github.com/aliasrobotics/cai) | Cybersecurity AI (CAI), the framework for AI Security | 9.9k ⭐ | Python | 3 months ago | 🟢 |
 
 ## 📦 Container Security
@@ -114,16 +114,16 @@
 
 | Tool | Description | Stars | Language | Last Commit | Health |
 |------|-------------|-------|----------|-------------|--------|
-| [trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes... | 40.0k ⭐ | Go | Today | 🟢 |
+| [trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes... | 40.0k ⭐ | Go | 1 day ago | 🟢 |
 | [quivr](https://github.com/The-Vibe-Company/quivr) | An open-source engine that turns continuous content streams into search and moni... | 39.7k ⭐ | Go | Today | 🟢 |
 | [quivr](https://github.com/The-Vibe-Company/quivr) | An open-source engine that turns continuous content streams into search and moni... | 39.7k ⭐ | Go | Today | 🟢 |
-| [ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev... | 31.8k ⭐ | Go | Today | 🟢 |
+| [ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev... | 32.4k ⭐ | Go | Today | 🟢 |
 | [authelia](https://github.com/authelia/authelia) | The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-... | 29.8k ⭐ | Go | Today | 🟢 |
-| [setup-ipsec-vpn](https://github.com/hwdsl2/setup-ipsec-vpn) | Set up your own IPsec VPN server in just a few minutes, with IPsec/L2TP, Cisco I... | 29.2k ⭐ | Shell | 1 day ago | 🟢 |
+| [setup-ipsec-vpn](https://github.com/hwdsl2/setup-ipsec-vpn) | Set up your own IPsec VPN server in just a few minutes, with IPsec/L2TP, Cisco I... | 29.2k ⭐ | Shell | 2 days ago | 🟢 |
 | [authentik](https://github.com/goauthentik/authentik) | The authentication glue you need. | 26.6k ⭐ | Python | Today | 🟢 |
 | [cilium](https://github.com/cilium/cilium) | eBPF-based Networking, Security, and Observability | 26.0k ⭐ | Go | Today | 🟢 |
-| [slim](https://github.com/slimtoolkit/slim) | Slim(toolkit): Don't change anything in your container image and minify it by up... | 23.6k ⭐ | Go | 2 months ago | 🟡 |
-| [teleport](https://github.com/gravitational/teleport) | The easiest, and most secure way to access and protect all of your infrastructur... | 21.2k ⭐ | Go | 2 days ago | 🟢 |
+| [slim](https://github.com/slimtoolkit/slim) | Slim(toolkit): Don't change anything in your container image and minify it by up... | 23.5k ⭐ | Go | 2 months ago | 🟡 |
+| [teleport](https://github.com/gravitational/teleport) | The easiest, and most secure way to access and protect all of your infrastructur... | 21.2k ⭐ | Go | 3 days ago | 🟢 |
 
 ## ☁️ Cloud Security Tools
 
@@ -131,8 +131,8 @@
 
 | Tool | Description | Stars | Language | Last Commit | Health |
 |------|-------------|-------|----------|-------------|--------|
-| [algo](https://github.com/trailofbits/algo) | Set up a personal VPN in the cloud | 30.5k ⭐ | Python | 1 day ago | 🟢 |
-| [sops](https://github.com/getsops/sops) | Simple and flexible tool for managing secrets | 24.0k ⭐ | Go | 3 days ago | 🟢 |
+| [algo](https://github.com/trailofbits/algo) | Set up a personal VPN in the cloud | 30.5k ⭐ | Python | 2 days ago | 🟢 |
+| [sops](https://github.com/getsops/sops) | Simple and flexible tool for managing secrets | 24.0k ⭐ | Go | 4 days ago | 🟢 |
 | [90DaysOfCyberSecurity](https://github.com/farhanashrafdev/90DaysOfCyberSecurity) | This repository contains a 90-day cybersecurity study plan, along with resources... | 21.9k ⭐ | None | 2 months ago | 🟡 |
 | [hydra](https://github.com/ory/hydra) | Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integ... | 17.7k ⭐ | Go | 4 months ago | 🟡 |
 | [prowler](https://github.com/prowler-cloud/prowler) | Prowler is the world’s most widely used open-source cloud security platform that... | 15.4k ⭐ | Python | Today | 🟢 |
@@ -148,12 +148,12 @@
 
 | Tool | Description | Stars | Language | Last Commit | Health |
 |------|-------------|-------|----------|-------------|--------|
-| [the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,... | 263.5k ⭐ | None | 2 years ago | 🟡 |
+| [the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners,... | 263.7k ⭐ | None | 2 years ago | 🟡 |
 | [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | List of Computer Science courses with video lectures. | 85.1k ⭐ | None | 6 days ago | 🟢 |
-| [nginx](https://github.com/nginx/nginx) | The official NGINX Open Source repository. | 34.4k ⭐ | C | 6 days ago | 🟢 |
+| [nginx](https://github.com/nginx/nginx) | The official NGINX Open Source repository. | 34.4k ⭐ | C | 1 week ago | 🟢 |
 | [CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | The OWASP Cheat Sheet Series was created to provide a concise collection of high... | 34.3k ⭐ | JavaScript | Today | 🟢 |
-| [hosts](https://github.com/StevenBlack/hosts) | 🔒 Consolidating and extending hosts files from several well-curated sources. Opt... | 31.5k ⭐ | Python | Today | 🟢 |
-| [lynis](https://github.com/CISOfy/lynis) | Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists... | 16.9k ⭐ | Shell | 1 week ago | 🟢 |
+| [hosts](https://github.com/StevenBlack/hosts) | 🔒 Consolidating and extending hosts files from several well-curated sources. Opt... | 31.6k ⭐ | Python | 1 day ago | 🟢 |
+| [lynis](https://github.com/CISOfy/lynis) | Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists... | 16.9k ⭐ | Shell | 2 weeks ago | 🟢 |
 | [bytebase](https://github.com/bytebase/bytebase) | Database governance built for humans and agents — controlling changes and access... | 14.8k ⭐ | TypeScript | Today | 🟢 |
 | [codex-security](https://github.com/openai/codex-security) | OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixi... | 14.6k ⭐ | TypeScript | Today | 🟢 |
 | [test-your-sysadmin-skills](https://github.com/trimstray/test-your-sysadmin-skills) | A collection of Linux Sysadmin Test Questions and Answers. Test your knowledge a... | 11.9k ⭐ | None | 2 years ago | 🟡 |
@@ -165,16 +165,16 @@
 
 | Tool | Description | Stars | Language | Last Commit | Health |
 |------|-------------|-------|----------|-------------|--------|
-| [sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | 120.9k ⭐ | Python | Today | 🟢 |
+| [sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | 121.1k ⭐ | Python | Today | 🟢 |
 | [ImHex](https://github.com/WerWolv/ImHex) | 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their ret... | 56.2k ⭐ | C++ | Today | 🟢 |
 | [radare2](https://github.com/radareorg/radare2) | UNIX-like reverse engineering framework and command-line toolset | 25.6k ⭐ | C | Today | 🟢 |
 | [osquery](https://github.com/osquery/osquery) | SQL powered operating system instrumentation, monitoring, and analytics. | 23.8k ⭐ | C++ | 1 day ago | 🟢 |
-| [mvt](https://github.com/mvt-project/mvt) | MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devi... | 16.3k ⭐ | Python | 3 days ago | 🟢 |
+| [mvt](https://github.com/mvt-project/mvt) | MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devi... | 16.3k ⭐ | Python | 4 days ago | 🟢 |
 | [shadowsocks-rust](https://github.com/shadowsocks/shadowsocks-rust) | A Rust port of shadowsocks | 11.0k ⭐ | Rust | Today | 🟢 |
 | [awesome-incident-response](https://github.com/meirwah/awesome-incident-response) | A curated list of tools for incident response | 9.6k ⭐ | None | 1 week ago | 🟢 |
-| [AiSOC](https://github.com/beenuar/AiSOC) | Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE... | 9.2k ⭐ | Python | 1 day ago | 🟢 |
+| [AiSOC](https://github.com/beenuar/AiSOC) | Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE... | 9.3k ⭐ | Python | Today | 🟢 |
 | [volatility](https://github.com/volatilityfoundation/volatility) | An advanced memory forensics framework | 8.1k ⭐ | Python | 1 year ago | 🟢 |
-| [ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) | Proxy Client to force proxy to any Windows, MacOS, Linux, Android & iOS Applicat... | 7.6k ⭐ | C | 4 days ago | 🟢 |
+| [ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) | Proxy Client to force proxy to any Windows, MacOS, Linux, Android & iOS Applicat... | 7.6k ⭐ | C | Today | 🟢 |
 
 ## 🎯 Penetration Testing
 
@@ -187,10 +187,10 @@
 | [sqlmap](https://github.com/sqlmapproject/sqlmap) | Automatic SQL injection and database takeover tool | 39.1k ⭐ | Python | Today | 🟢 |
 | [SWE-agent](https://github.com/SWE-agent/SWE-agent) | SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM ... | 20.9k ⭐ | Python | 1 week ago | 🟢 |
 | [ffuf](https://github.com/ffuf/ffuf) | Fast web fuzzer written in Go | 17.2k ⭐ | Go | 2 months ago | 🟡 |
-| [hacker-roadmap](https://github.com/sundowndev/hacker-roadmap) | A collection of hacking tools, resources and references to practice ethical hack... | 15.7k ⭐ | None | 3 years ago | 🟡 |
-| [gobuster](https://github.com/OJ/gobuster) | Directory/File, DNS and VHost busting tool written in Go | 14.4k ⭐ | Go | 1 week ago | 🟢 |
+| [hacker-roadmap](https://github.com/sundowndev/hacker-roadmap) | A collection of hacking tools, resources and references to practice ethical hack... | 15.8k ⭐ | None | 3 years ago | 🟡 |
+| [gobuster](https://github.com/OJ/gobuster) | Directory/File, DNS and VHost busting tool written in Go | 14.4k ⭐ | Go | Today | 🟢 |
 | [john](https://github.com/openwall/john) | John the Ripper jumbo - advanced offline password cracker, which supports hundre... | 14.0k ⭐ | C | 2 days ago | 🟢 |
-| [thc-hydra](https://github.com/vanhauser-thc/thc-hydra) | hydra | 12.6k ⭐ | C | 6 days ago | 🟢 |
+| [thc-hydra](https://github.com/vanhauser-thc/thc-hydra) | hydra | 12.6k ⭐ | C | 1 week ago | 🟢 |
 | [fsociety](https://github.com/Manisso/fsociety) | fsociety Hacking Tools Pack – A Penetration Testing Framework | 12.5k ⭐ | Python | 4 months ago | 🟡 |
 
 ## 🔒 Cryptography
@@ -199,16 +199,16 @@
 
 | Tool | Description | Stars | Language | Last Commit | Health |
 |------|-------------|-------|----------|-------------|--------|
-| [caddy](https://github.com/caddyserver/caddy) | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS | 80.0k ⭐ | Go | 1 day ago | 🟢 |
-| [mitmproxy](https://github.com/mitmproxy/mitmproxy) | An interactive TLS-capable intercepting HTTP proxy for penetration testers and s... | 47.3k ⭐ | Python | 2 days ago | 🟢 |
+| [caddy](https://github.com/caddyserver/caddy) | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS | 80.0k ⭐ | Go | 2 days ago | 🟢 |
+| [mitmproxy](https://github.com/mitmproxy/mitmproxy) | An interactive TLS-capable intercepting HTTP proxy for penetration testers and s... | 47.3k ⭐ | Python | Today | 🟢 |
 | [openssl](https://github.com/openssl/openssl) | General purpose TLS and crypto library | 31.6k ⭐ | C | Today | 🟢 |
 | [simplex-chat](https://github.com/simplex-chat/simplex-chat) | SimpleX - the first messaging network operating without user identifiers of any ... | 19.8k ⭐ | Haskell | Today | 🟢 |
-| [cryptomator](https://github.com/cryptomator/cryptomator) | Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for you... | 16.6k ⭐ | Java | Today | 🟡 |
+| [cryptomator](https://github.com/cryptomator/cryptomator) | Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for you... | 16.6k ⭐ | Java | 1 day ago | 🟡 |
 | [libsodium](https://github.com/jedisct1/libsodium) | A modern, portable, easy to use crypto library. | 14.1k ⭐ | C | 1 week ago | 🟢 |
-| [opennhp](https://github.com/OpenNHP/opennhp) | Make your infrastructure invisible to attackers. OpenNHP implements the Network-... | 14.0k ⭐ | Go | 2 days ago | 🟢 |
+| [opennhp](https://github.com/OpenNHP/opennhp) | Make your infrastructure invisible to attackers. OpenNHP implements the Network-... | 14.0k ⭐ | Go | Today | 🟢 |
 | [tink](https://github.com/tink-crypto/tink) | Tink is a multi-language, cross-platform, open source library that provides cryp... | 13.5k ⭐ | Java | 2 years ago | 🟢 |
 | [YubiKey-Guide](https://github.com/drduh/YubiKey-Guide) | Community guide to using YubiKey for GnuPG and SSH - protect secrets with hardwa... | 13.1k ⭐ | HTML | 1 month ago | 🟢 |
-| [monero](https://github.com/monero-project/monero) | Monero: the secure, private, untraceable cryptocurrency | 11.0k ⭐ | C++ | Today | 🟢 |
+| [monero](https://github.com/monero-project/monero) | Monero: the secure, private, untraceable cryptocurrency | 11.0k ⭐ | C++ | 1 day ago | 🟢 |
 
 ## 📚 Security Learning
 
@@ -217,13 +217,13 @@
 | Tool | Description | Stars | Language | Last Commit | Health |
 |------|-------------|-------|----------|-------------|--------|
 | [x64dbg](https://github.com/x64dbg/x64dbg) | An open-source user mode debugger for Windows. Optimized for reverse engineering... | 50.5k ⭐ | C++ | Today | 🟢 |
-| [juice-shop](https://github.com/juice-shop/juice-shop) | OWASP Juice Shop: Probably the most modern and sophisticated insecure web applic... | 14.6k ⭐ | TypeScript | 3 days ago | 🟢 |
+| [juice-shop](https://github.com/juice-shop/juice-shop) | OWASP Juice Shop: Probably the most modern and sophisticated insecure web applic... | 14.6k ⭐ | TypeScript | 4 days ago | 🟢 |
 | [DVWA](https://github.com/digininja/DVWA) | Damn Vulnerable Web Application (DVWA) | 14.1k ⭐ | PHP | 2 weeks ago | 🟢 |
 | [awesome-ctf](https://github.com/apsdehal/awesome-ctf) | A curated list of CTF frameworks, libraries, resources and softwares | 12.0k ⭐ | JavaScript | 2 years ago | 🟡 |
 | [howtheysre](https://github.com/upgundecha/howtheysre) | A curated collection of publicly available resources on how technology and tech-... | 9.9k ⭐ | JavaScript | 2 months ago | 🟢 |
-| [Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | Building 70 Projects ranging from beginner to advanced so anyone can — learn fro... | 9.8k ⭐ | Go | 2 days ago | 🟢 |
-| [WebGoat](https://github.com/WebGoat/WebGoat) | WebGoat is a deliberately insecure application | 9.5k ⭐ | Java | Today | 🟢 |
-| [Cairn](https://github.com/oritera/Cairn) | Cairn is a general-purpose AI state-space search engine, validated first on auto... | 6.7k ⭐ | Python | 2 months ago | 🟢 |
+| [Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | Building 70 Projects ranging from beginner to advanced so anyone can — learn fro... | 9.8k ⭐ | Go | Today | 🟢 |
+| [WebGoat](https://github.com/WebGoat/WebGoat) | WebGoat is a deliberately insecure application | 9.5k ⭐ | Java | 1 day ago | 🟢 |
+| [Cairn](https://github.com/oritera/Cairn) | Cairn is a general-purpose AI state-space search engine, validated first on auto... | 6.8k ⭐ | Python | 2 months ago | 🟢 |
 | [Top10](https://github.com/OWASP/Top10) | Official OWASP Top 10 Document Repository | 6.7k ⭐ | HTML | 2 months ago | 🟢 |
 | [privacy.sexy](https://github.com/undergroundwires/privacy.sexy) | Open-source tool to enforce privacy & security best-practices on Windows, macOS ... | 6.2k ⭐ | TypeScript | 9 months ago | 🟢 |
 
@@ -234,7 +234,7 @@
 | [SafeLine](https://github.com/chaitin/SafeLine) | SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to prote... | 23.5k ⭐ | Go | 1 week ago | 🟡 |
 | [bettercap](https://github.com/bettercap/bettercap) | The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks recon... | 20.4k ⭐ | Go | Today | 🟢 |
 | [opensnitch](https://github.com/evilsocket/opensnitch) | OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Sn... | 14.4k ⭐ | Python | 4 months ago | 🟡 |
-| [scapy](https://github.com/secdev/scapy) | Scapy: the Python-based interactive packet manipulation program & library. | 12.7k ⭐ | Python | 2 days ago | 🟢 |
+| [scapy](https://github.com/secdev/scapy) | Scapy: the Python-based interactive packet manipulation program & library. | 12.7k ⭐ | Python | 3 days ago | 🟢 |
 | [hetty](https://github.com/dstotijn/hetty) | An HTTP toolkit for security research. | 12.6k ⭐ | Go | 4 months ago | 🟡 |
 | [netmaker](https://github.com/gravitl/netmaker) | Netmaker is a WireGuard-powered Zero Trust networking platform for building fast... | 11.9k ⭐ | Go | Today | 🟢 |
 | [ESP32-BlueJammer](https://github.com/EmenstaNougat/ESP32-BlueJammer) | The ESP32-BlueJammer (Bluetooth jammer, BLE jammer, WiFi jammer, RC jammer) disr... | 9.1k ⭐ | None | 8 months ago | 🟢 |
@@ -249,14 +249,14 @@
 | [Argus](https://github.com/divinelabio/Argus) | The Ultimate Information Gathering Toolkit | 4.4k ⭐ | Python | 11 months ago | 🟢 |
 | [gasmask](https://github.com/twelvesec/gasmask) | Information gathering tool - OSINT | 1.5k ⭐ | Python | 5 years ago | 🔴 |
 | [chiasmodon](https://github.com/chiasmod0n/chiasmodon) | Chiasmodon is an OSINT  tool designed to assist in the process of gathering info... | 706 ⭐ | Python | 1 year ago | 🔴 |
-| [Ominis-OSINT](https://github.com/AnonCatalyst/Ominis-OSINT) | This Python application is an OSINT (Open Source Intelligence) tool called "Omin... | 663 ⭐ | Python | 1 day ago | 🟡 |
+| [Ominis-OSINT](https://github.com/AnonCatalyst/Ominis-OSINT) | This Python application is an OSINT (Open Source Intelligence) tool called "Omin... | 663 ⭐ | Python | 2 days ago | 🟡 |
 | [IRCP](https://github.com/internet-relay-chat/IRCP) | A robust information gathering tool for large scale reconnaissance on Internet R... | 54 ⭐ | Python | 3 years ago | 🔴 |
 
 ## Mobile Security
 
 | Tool | Description | Stars | Language | Last Commit | Health |
 |------|-------------|-------|----------|-------------|--------|
-| [rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, from app behavior down to native binaries... | 489.1k ⭐ | TypeScript | Today | 🟢 |
+| [rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior d... | 489.8k ⭐ | TypeScript | Today | 🟢 |
 | [Obtainium](https://github.com/ImranR98/Obtainium) | Get Android app updates straight from the source. | 22.3k ⭐ | Dart | 1 week ago | 🟡 |
 | [matomo](https://github.com/matomo-org/matomo) | Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/j... | 22.1k ⭐ | PHP | Today | 🟢 |
 | [GhostTrack](https://github.com/HunxByts/GhostTrack) | Useful tool to track location or mobile number | 21.1k ⭐ | Python | 2 years ago | 🔴 |
