@@ -1304,6 +1304,9 @@ vulnerability_scanners:
   description: 'A free, open-source alternative to Burp Suite: an intercepting proxy
     and web app security testing suite with Repeater, Intruder, Collaborator and a
     built-in OWASP ZAP scanner. Linux, AGPL-3.0.'
+- name: dsh-infinite-gen-5
+  repo: Minglink/dsh-infinite-gen-5
+  description: Claude、Codex、反重力、Deepseek 最强逆向工具插件（无限五代）     求 Star 收藏 ⭐欢迎大家提交项目的改进
 security_automation:
 - name: semgrep
   repo: semgrep/semgrep
@@ -1481,6 +1484,10 @@ security_automation:
   repo: ultrasecurity/Storm-Breaker
   description: Full-featured Social Engineering Framework with Page Cloning, MITM
     Proxy, Credential Capture, Session Extraction, and Real-time Monitoring.
+- name: AXguard
+  repo: awarexone/AXguard
+  description: Open-source AI security tool to scan and fix vulnerabilities in your
+    vibe-coded projects before you ship. AXguard by AwareXone.
 threat_intelligence:
 - name: misp
   repo: MISP/MISP
