@@ -1307,6 +1307,11 @@ vulnerability_scanners:
 - name: dsh-infinite-gen-5
   repo: Minglink/dsh-infinite-gen-5
   description: Claude、Codex、反重力、Deepseek 最强逆向工具插件（无限五代）     求 Star 收藏 ⭐欢迎大家提交项目的改进
+- name: open-suite
+  repo: open-web-security/open-suite
+  description: 'Free and open-source web security testing suite: intercepting proxy,
+    Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and
+    Windows. AGPL-3.0.'
 security_automation:
 - name: semgrep
   repo: semgrep/semgrep
