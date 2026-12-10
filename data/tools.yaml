@@ -1312,6 +1312,11 @@ vulnerability_scanners:
   description: 'Free and open-source web security testing suite: intercepting proxy,
     Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and
     Windows. AGPL-3.0.'
+- name: redwitness
+  repo: capture0x/redwitness
+  description: 'AI penetration testing platform: find prompt injection, jailbreaks,
+    data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes,
+    replay-verified evidence, client-ready reports.'
 security_automation:
 - name: semgrep
   repo: semgrep/semgrep
@@ -2163,6 +2168,12 @@ devsecops:
   repo: joe-shenouda/awesome-cyber-skills
   description: Hands-on cybersecurity labs, vulnerable applications and cyber ranges
     for practicing offensive and defensive security skills
+- name: cyber-neo
+  repo: soyenriquerocha/cyber-neo
+  description: Open-source cybersecurity analysis agent for Claude Code. Scans projects
+    for vulnerabilities across all OWASP 2025 Top 10 and CWE Top 25 categories. 11
+    security domains, 60+ secret patterns, parallel subagent analysis, professional
+    report generation. Built by tododeia.com
 incident_response:
 - name: volatility
   repo: volatilityfoundation/volatility
