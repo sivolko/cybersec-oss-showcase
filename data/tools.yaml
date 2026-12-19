@@ -1317,6 +1317,11 @@ vulnerability_scanners:
   description: 'AI penetration testing platform: find prompt injection, jailbreaks,
     data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes,
     replay-verified evidence, client-ready reports.'
+- name: idorbite
+  repo: zuhairhalawa/idorbite
+  description: Static scanner that flags sibling-handler authorization gaps (IDOR
+    / broken object-level authorization) in JS/TS backends — finds handlers missing
+    the check their siblings have.
 security_automation:
 - name: semgrep
   repo: semgrep/semgrep
@@ -2678,6 +2683,9 @@ penetration_testing:
   repo: s0ld13rr/pentestcode
   description: PentestCode - Multi-agent AI penetration testing system with persistent
     engagement state, strategic coordination, and parallel autonomous operations.
+- name: OpenHack
+  repo: openhackai/OpenHack
+  description: 'The #1 Open Source Pentest Harness'
 cryptography:
 - name: libsodium
   repo: jedisct1/libsodium
