@@ -1322,6 +1322,9 @@ vulnerability_scanners:
   description: Static scanner that flags sibling-handler authorization gaps (IDOR
     / broken object-level authorization) in JS/TS backends — finds handlers missing
     the check their siblings have.
+- name: gopoc
+  repo: safecat1/gopoc
+  description: 用cel-go重现了长亭xray的poc检测功能的轮子
 security_automation:
 - name: semgrep
   repo: semgrep/semgrep
