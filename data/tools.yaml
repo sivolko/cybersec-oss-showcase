@@ -2689,6 +2689,12 @@ penetration_testing:
 - name: OpenHack
   repo: openhackai/OpenHack
   description: 'The #1 Open Source Pentest Harness'
+- name: Evil-M5Project
+  repo: 7h30th3r0n3/Evil-M5Project
+  description: Open-source offensive and defensive security firmware for M5Stack and
+    ESP32 boards (Cardputer, Core2/S3, Tab5, StickC, CYD, T-Deck and more). One modular
+    firmware for WiFi, BLE, NFC/RFID, Sub-GHz and network attacks. For CTFs, labs
+    and authorized testing.
 cryptography:
 - name: libsodium
   repo: jedisct1/libsodium
