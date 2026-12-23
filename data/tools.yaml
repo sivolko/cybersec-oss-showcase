@@ -1325,6 +1325,10 @@ vulnerability_scanners:
 - name: gopoc
   repo: safecat1/gopoc
   description: 用cel-go重现了长亭xray的poc检测功能的轮子
+- name: ai-pentest
+  repo: khang99kl/ai-pentest
+  description: AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST
+    端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。
 security_automation:
 - name: semgrep
   repo: semgrep/semgrep
