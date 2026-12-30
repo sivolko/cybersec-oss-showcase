@@ -1329,6 +1329,10 @@ vulnerability_scanners:
   repo: khang99kl/ai-pentest
   description: AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST
     端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。
+- name: Priv-esc-auditor
+  repo: elsyegvirre/Priv-esc-auditor
+  description: Windows local privilege escalation (LPE) auditor and auto-remediator
+    that detects and patches Unquoted Service Paths and insecure service permissions.
 security_automation:
 - name: semgrep
   repo: semgrep/semgrep
