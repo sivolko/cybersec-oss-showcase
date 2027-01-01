@@ -1333,6 +1333,11 @@ vulnerability_scanners:
   repo: elsyegvirre/Priv-esc-auditor
   description: Windows local privilege escalation (LPE) auditor and auto-remediator
     that detects and patches Unquoted Service Paths and insecure service permissions.
+- name: osert-suite
+  repo: osert-org/osert-suite
+  description: 'OSERT Suite: free and open-source web security testing. Intercepting
+    proxy, Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS
+    and Windows. AGPL-3.0.'
 security_automation:
 - name: semgrep
   repo: semgrep/semgrep
